@@ -8,3 +8,6 @@ What is the cheapest method of shipping a 4.8 pound package and how much would i
 Ground Shipping
 What is the cheapest method of shipping a 41.5 pound package and how much would it cost?
 Premium Shipping
+
+An alternative solution:
+[Shipping Project Solution](https://github.com/Codecademy/learn-python/blob/main/2-control-flow/sals-shipping/shipping.py)
